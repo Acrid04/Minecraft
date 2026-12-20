@@ -1,0 +1,39 @@
+{
+  "anvil_cost": 0,
+  "description": [{"text": "","color":"gold"},{"text":"Bane of Arthropods","color":"#ff004c","italic":true}],
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_level": 20,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "poisonous_potato",
+  "weight": 1,
+  "effects": {
+    "damage": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 2.5,
+            "per_level_above_first": 2.5
+          }
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "#minecraft:sensitive_to_bane_of_arthropods"
+          }
+        }
+      }
+    ]
+  }
+}

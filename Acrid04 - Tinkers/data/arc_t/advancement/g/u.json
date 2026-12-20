@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "use_item": {
+      "trigger": "using_item",
+      "conditions": {"item": {
+          "predicates": {
+            "enchantments":[{
+              "enchantments": "arc_t:_g",
+              "levels": 1
+            }]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_t:g/u"
+  }
+}

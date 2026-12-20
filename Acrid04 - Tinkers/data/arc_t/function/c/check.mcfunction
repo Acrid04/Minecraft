@@ -1,0 +1,11 @@
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate set value []
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:3b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:4b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:5b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:12b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:13b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:14b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:21b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:22b}]
+data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate append from block ~ ~ ~ Items[{Slot:23b}]
+execute store success score #CrafterUpdate arc_t run data modify entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdateOld set from entity @s equipment.feet.components.minecraft:custom_data.CrafterUpdate

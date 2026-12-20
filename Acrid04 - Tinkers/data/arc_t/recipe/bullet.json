@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["copper_nugget","paper","gunpowder"],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 3,
+    "components": {
+      "minecraft:custom_data": {"arc_t_gb":true},
+      "minecraft:item_model": "copper_nugget",
+      "minecraft:item_name": "Bullet",
+      "!minecraft:consumable": {},
+      "minecraft:max_stack_size": 99
+    }
+  }
+}

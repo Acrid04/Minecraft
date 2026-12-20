@@ -1,0 +1,2 @@
+execute store result score #New arc_t.fall.x0 run data get entity @s Pos[1]
+execute unless score #New arc_t.fall.x0 < @s arc_t.fall.x0 store result score @s arc_t.fall.x0 run scoreboard players get #New arc_t.fall.x0

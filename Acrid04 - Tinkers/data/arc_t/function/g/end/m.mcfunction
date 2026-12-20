@@ -1,0 +1,1 @@
+$execute positioned ~-1 ~-1 ~-1 run damage @n[dx=1,dy=1,dz=1,type=!#arc_cards:noattack,tag=!arc_t.g.u] $(Damage) $(DamageType) by @s from @s

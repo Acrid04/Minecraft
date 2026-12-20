@@ -1,0 +1,1 @@
+scoreboard players remove @a[scores={arc_t.g.c=1..}] arc_t.g.c 1

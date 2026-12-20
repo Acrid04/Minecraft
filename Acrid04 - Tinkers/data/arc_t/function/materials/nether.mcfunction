@@ -1,0 +1,11 @@
+data modify storage arc_t:c CrafterItems append value {m:"netherite",id:"minecraft:netherite_ingot",t:2b}
+data modify storage arc_t:c CrafterItems append value {m:"netherite",id:"arc_t:netherite_rod",t:1b}
+data modify storage arc_t:c RodA append value {m:"netherite",i:{id:"minecraft:netherite_ingot"}}
+data modify storage arc_t:c RodB append value {m:"netherite",i:{id:"minecraft:structure_block",components:{"minecraft:custom_data":{arc_tID:"arc_t:netherite_rod"},"minecraft:item_model":"arc_t:rod","minecraft:custom_model_data":{colors:[I;5065037]},"minecraft:item_name":{translate:"item.arc_t.rod",fallback:"%s Rod",with:[{translate:"arc_t.material.netherite",fallback:"Netherite"}]},"minecraft:rarity":"common"}}}
+data modify storage arc_t:c MaterialStats append value {m:"netherite",n:"Netherite",c:5065037,tc:"#ADABAD",armor:8,S:38,M:30b,at:3,kb:0.1,fire:1b,es:"minecraft:item.armor.equip_netherite",A:{t:"arc_t:netherborn",tl:1b},T1:{d:450,ml:"#incorrect_for_netherite_tool",t:"arc_t:netherborn",tl:1b,ms:9,ad:7},T2:{d:110,dm:1.1,t:"arc_t:netherborn",tl:1b},T3:{d:120,t:"arc_t:netherborn",tl:1b}}
+
+data modify storage arc_t:c CrafterItems append value {m:"netherrack",id:"minecraft:netherrack",t:2b}
+data modify storage arc_t:c CrafterItems append value {m:"netherrack",id:"arc_t:netherrack_rod",t:1b}
+data modify storage arc_t:c RodA append value {m:"netherrack",i:{id:"minecraft:netherrack"}}
+data modify storage arc_t:c RodB append value {m:"netherrack",i:{id:"minecraft:structure_block",components:{"minecraft:custom_data":{arc_tID:"arc_t:netherrack_rod"},"minecraft:item_model":"arc_t:rod","minecraft:custom_model_data":{colors:[I;8007214]},"minecraft:item_name":{translate:"item.arc_t.rod",fallback:"%s Rod",with:[{translate:"arc_t.material.netherrack",fallback:"Netherrack"}]},"minecraft:rarity":"common"}}}
+data modify storage arc_t:c MaterialStats append value {m:"netherrack",n:"Netherrack",c:8007214,tc:"#CDB0B0",armor:3.5,S:30,M:15b,T1:{d:270,ml:"#incorrect_for_stone_tool",t:"arc_t:hellish",tl:2b,ms:4.5,ad:3},T2:{d:-150,dm:0.85,t:"arc_t:hellish",tl:1b},T3:{d:75,t:"arc_t:hellish",tl:1b}}

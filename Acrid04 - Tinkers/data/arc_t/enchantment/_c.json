@@ -1,0 +1,28 @@
+{
+  "anvil_cost": 0,
+  "description": "???",
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "chest"
+  ],
+  "supported_items": "poisonous_potato",
+  "weight": 1,
+  "effects": {
+    "tick": [
+      {
+        "effect": {
+          "type": "run_function",
+          "function": "arc_t:c/tick"
+        }
+      }
+    ]
+  }
+}

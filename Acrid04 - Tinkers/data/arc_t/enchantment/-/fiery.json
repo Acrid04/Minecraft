@@ -1,0 +1,32 @@
+{
+  "description": [{"text": "","color":"gold"},{"text":"Fiery","color":"#ff6600"}],
+  "supported_items": "poisonous_potato",
+  "weight": 1,
+  "max_level": 3,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots":["mainhand"],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:ignite",
+          "duration": {
+            "type": "minecraft:linear",
+            "base": 4,
+            "per_level_above_first": 4
+          }
+        },
+        "enchanted": "attacker"
+      }
+    ]
+  }
+}

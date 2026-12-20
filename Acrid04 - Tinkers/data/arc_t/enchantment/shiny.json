@@ -1,0 +1,18 @@
+{
+  "anvil_cost": 0,
+  "description": [{"text": "","color":"gold"},{"text":"Shiny","color":"yellow"}],
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "hand"
+  ],
+  "supported_items": "poisonous_potato",
+  "weight": 1
+}

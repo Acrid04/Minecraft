@@ -1,0 +1,8 @@
+{
+    "replace": false,
+    "values": [
+        "arc_t:gun",
+        "arc_t:crack",
+        "arc_t:smash"
+    ]
+}

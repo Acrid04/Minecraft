@@ -1,0 +1,32 @@
+{
+  "anvil_cost": 0,
+  "description": [{"text": "","color":"gold"},{"text":"STABLE","color":"dark_purple"}],
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "hand"
+  ],
+  "supported_items": "poisonous_potato",
+  "weight": 1,
+  "effects": {
+    "attributes": [
+      {
+        "id": "arc_t:stable",
+        "attribute": "knockback_resistance",
+        "operation": "add_value",
+        "amount": {
+          "type": "linear",
+          "base": 0.2,
+          "per_level_above_first": 0.2
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    [
+      "minecraft:crafting_table"
+    ]
+  ],
+  "result": {"id":"minecraft:armor_stand","count":1,"components":{"minecraft:entity_data":{"id":"minecraft:armor_stand","Marker":true,"Invisible":true,"NoGravity":true,"equipment":{"chest":{"id":"minecraft:poisonous_potato","count":1,"components":{"minecraft:enchantments":{"arc_t:_c":1}}}}},"minecraft:item_name":"Tinker Table","minecraft:item_model":"crafting_table","minecraft:enchantment_glint_override":true}}
+}

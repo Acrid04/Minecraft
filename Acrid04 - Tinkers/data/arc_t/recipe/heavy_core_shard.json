@@ -1,0 +1,5 @@
+{
+    "type": "stonecutting",
+    "ingredient": "heavy_core",
+    "result": {"id":"minecraft:structure_block","count":6,"components":{"minecraft:custom_data":{"arc_tID":"arc_t:heavy_core_fragment"},"minecraft:item_model":"arc_t:fragment","minecraft:custom_model_data":{"colors":[10068398]},"minecraft:item_name":"Heavy Core Fragment","minecraft:rarity":"common"}}
+}

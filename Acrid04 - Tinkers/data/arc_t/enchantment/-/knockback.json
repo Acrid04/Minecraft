@@ -1,0 +1,32 @@
+{
+  "anvil_cost": 0,
+  "description": [{"text": "","color":"gold"},{"text":"Knockback","color":"#ccf5ee","italic":true}],
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_level": 20,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "poisonous_potato",
+  "weight": 1,
+  "effects": {
+    "knockback": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": 1,
+            "per_level_above_first": 1
+          }
+        }
+      }
+    ]
+  }
+}

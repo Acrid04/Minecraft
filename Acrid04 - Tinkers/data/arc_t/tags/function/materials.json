@@ -1,0 +1,12 @@
+{
+    "replace": false,
+    "values": [
+        "arc_t:materials/end",
+        "arc_t:materials/mystical",
+        "arc_t:materials/nature",
+        "arc_t:materials/nether",
+        "arc_t:materials/rods",
+        "arc_t:materials/stone",
+        "arc_t:materials/wood"
+    ]
+}

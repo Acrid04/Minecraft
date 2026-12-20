@@ -1,0 +1,56 @@
+{
+  "description": [{"text": "","color":"gold"},{"text":"Wind Charged","color":"#cbbbeb"}],
+  "supported_items": "poisonous_potato",
+  "weight": 1,
+  "max_level": 3,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots":["mainhand"],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "attacker",
+        "effect": {
+          "type": "minecraft:explode",
+          "block_interaction": "trigger",
+          "immune_blocks": "#minecraft:blocks_wind_charge_explosions",
+          "knockback_multiplier": {
+              "type": "minecraft:linear",
+              "base": 2,
+              "per_level_above_first": 0.46666
+            },
+          "large_particle": {
+            "type": "minecraft:gust_emitter_large"
+          },
+          "radius": 3.5,
+          "small_particle": {
+            "type": "minecraft:gust_emitter_small"
+          },
+          "sound": "minecraft:entity.wind_charge.wind_burst"
+        },
+        "enchanted": "attacker",
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "direct_attacker",
+          "predicate": {
+            "flags": {
+              "is_flying": false
+            },
+            "movement": {
+              "fall_distance": {
+                "min": 1.5
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}
