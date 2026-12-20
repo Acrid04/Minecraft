@@ -1,0 +1,1 @@
+function arc_cards:te/_ with entity @s equipment.head.components.minecraft:custom_data

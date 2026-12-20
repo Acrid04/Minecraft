@@ -1,0 +1,22 @@
+{
+  "values": [
+    "minecraft:allay",
+    "minecraft:armadillo",
+    "minecraft:wolf",
+    "minecraft:axolotl",
+    "minecraft:cat",
+    "minecraft:bee",
+    "minecraft:frog",
+    "minecraft:turtle",
+    "minecraft:horse",
+    "minecraft:iron_golem",
+    "minecraft:villager",
+    "minecraft:wandering_trader",
+    "minecraft:sheep",
+    "minecraft:pig",
+    "minecraft:cow",
+    "minecraft:mooshroom",
+    "minecraft:parrot",
+    "minecraft:happy_ghast"
+  ]
+}

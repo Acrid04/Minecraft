@@ -1,0 +1,26 @@
+{
+    "description": "Unscribed Glyph",
+    "min_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "anvil_cost": 0,
+    "supported_items": "paper",
+    "slots": ["mainhand"],
+    "max_level": 1,
+    "weight": 1,
+    "effects": {
+        "tick":[
+            {
+                "effect": {
+                    "type": "run_function",
+                    "function": "arc_w:glyph/draw/tick"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:multi_action",
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "name",
+      "label": "Name (Json Format)",
+      "max_length": 999
+    }
+  ],
+  "can_close_with_escape": true,
+  "pause": false,
+  "columns": 1,
+  "title": "Modify Item Name",
+  "actions": [
+    {
+      "label": "Item Name",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function arc_cards:core/item/name {\"name\":\"$(name)\"}"
+      }
+    },
+    {
+      "label": "Custom Name",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function arc_cards:core/item/name_c {\"name\":\"$(name)\"}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "description": "Scribed Glyph",
+    "min_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 0,
+        "per_level_above_first": 0
+    },
+    "anvil_cost": 0,
+    "supported_items": "paper",
+    "slots": ["mainhand"],
+    "max_level": 1,
+    "weight": 1
+}

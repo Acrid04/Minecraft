@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "use_item": {
+      "trigger": "using_item",
+      "conditions": {"item": {
+          "predicates": {
+            "enchantments":[{
+              "enchantments": "arc_w:glyph/draw",
+              "levels": 1
+            }]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_w:glyph/draw/use"
+  }
+}

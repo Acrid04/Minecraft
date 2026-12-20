@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:mineable/hoe",
+    "#minecraft:mineable/pickaxe",
+    "#minecraft:mineable/axe",
+    "#minecraft:mineable/shovel",
+    "minecraft:glass",
+    "ochre_froglight",
+    "verdant_froglight",
+    "pearlescent_froglight"
+  ]
+}

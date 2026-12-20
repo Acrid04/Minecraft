@@ -1,0 +1,1 @@
+$function arc_cards:te/_/$(arc_cards_te)

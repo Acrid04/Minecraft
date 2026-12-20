@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:enderman",
+    "minecraft:wither_skeleton",
+    "minecraft:wither",
+    "minecraft:spider",
+    "minecraft:ender_dragon",
+    "minecraft:evoker",
+    "minecraft:vindicator",
+    "minecraft:pillager",
+    "minecraft:illusioner",
+    "minecraft:warden"
+  ]
+}

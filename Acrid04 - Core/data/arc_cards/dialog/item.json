@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:multi_action",
+  "inputs": [
+    {
+      "type": "minecraft:text",
+      "key": "type",
+      "label": {
+        "text": "Type",
+        "hover_event": {
+          "action": "show_text",
+          "value": "use; swap; attack"
+        }
+      }
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "spell",
+      "label": "Spell"
+    },
+    {
+      "type": "minecraft:text",
+      "key": "content",
+      "label": {
+        "text": "Content",
+        "hover_event": {
+          "action": "show_text",
+          "value": "Spell: \"\"; \"_u\"; \"_s\""
+        }
+      },
+      "max_length": 999
+    },
+    {
+      "type": "minecraft:text",
+      "key": "cooldown",
+      "label": "Cooldown"
+    },
+    {
+      "type": "minecraft:boolean",
+      "key": "glint",
+      "label": "Glint"
+    }
+  ],
+  "can_close_with_escape": true,
+  "pause": false,
+  "columns": 1,
+  "title": "Modify Item",
+  "actions": [
+    {
+      "label": "Give Item",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function arc_cards:core/item/$(spell) {\"type\":\"$(type)\",\"content\":\"$(content)\",\"cooldown\":$(cooldown),\"glint\":$(glint)}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+execute as @a[tag=arc_w.g.d] unless items entity @s weapon.mainhand paper[enchantments={"arc_w:glyph/draw":1}] run function arc_w:glyph/draw/reset

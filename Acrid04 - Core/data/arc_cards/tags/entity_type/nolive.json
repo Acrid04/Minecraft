@@ -1,0 +1,20 @@
+{
+  "values": [
+    "minecraft:item",
+    "minecraft:armor_stand",
+    "minecraft:item_frame",
+    "minecraft:glow_item_frame",
+    "minecraft:painting",
+    "#minecraft:arrows",
+    "#minecraft:boat",
+    "minecraft:experience_orb",
+    "minecraft:tnt",
+    "falling_block",
+    "minecraft:splash_potion",
+    "minecraft:area_effect_cloud",
+    "fireball",
+    "wind_charge",
+    "breeze_wind_charge",
+    "minecart"
+  ]
+}

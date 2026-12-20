@@ -1,0 +1,11 @@
+{
+    "values": [
+        "#minecraft:swords",
+        "#minecraft:axes",
+        "trident",
+        "#minecraft:spears",
+        "mace",
+        "#minecraft:pickaxes",
+        "#minecraft:shovels"
+    ]
+}

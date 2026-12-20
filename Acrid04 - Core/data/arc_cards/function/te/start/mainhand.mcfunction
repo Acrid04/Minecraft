@@ -1,0 +1,2 @@
+execute if entity @s[type=!player] run function arc_cards:te/_ with entity @s equipment.mainhand.components.minecraft:custom_data
+execute if entity @s[type=player] run function arc_cards:te/_ with entity @s SelectedItem.components.minecraft:custom_data
