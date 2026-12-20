@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": 
+          {
+            "type": "minecraft:entity_scores",
+            "entity": "this",
+            "scores": {
+              "arc_b.d": {
+                "min": 1
+              }
+            }
+          }
+        
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:reset/_"
+  }
+}

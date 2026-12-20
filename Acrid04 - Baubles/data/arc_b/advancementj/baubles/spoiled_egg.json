@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "player_hurt_entity",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.spoiled_egg"]},
+        "periodic_tick": 2
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/spoiled_egg"
+  }
+}

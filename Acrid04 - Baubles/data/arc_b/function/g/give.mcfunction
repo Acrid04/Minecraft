@@ -1,0 +1,6 @@
+#attribute_modifiers[n].id und potion_contents.custom_effects[n].show_particles werden ignoriert.
+summon item ~ ~ ~ {Item:{id:"minecraft:diamond",count:1,components:{"minecraft:custom_data":{arc_b:{id:"arc_b:g",charm:true}},"minecraft:attribute_modifiers":[{id:"g",type:"max_health",amount:1,operation:"add_value",slot:"armor"}],"minecraft:potion_contents":{custom_effects:[{id:"minecraft:absorption",amplifier:1,duration:-1,show_particles:false}]}}}}
+give @p diamond[custom_data={arc_b:{id:"arc_b:g",charm:true}},attribute_modifiers=[{id:"g",type:"max_health",amount:1,operation:"add_value",slot:"armor"}],potion_contents={custom_effects:[{id:"minecraft:absorption",amplifier:1,duration:-1,show_particles:false}]}] 1
+
+
+give @p poisonous_potato[!consumable,item_name="Baby Oil",lore=[{text:"Fits into Body Slot.",color:gray}],item_model="potion",custom_data={arc_b:{id:"arc_b:g",body:true}},attribute_modifiers=[{id:"g",type:"air_drag_modifier",amount:-0.9,operation:"add_value",slot:"armor"},{id:"g",type:"friction_modifier",amount:-0.9,operation:"add_value",slot:"armor"}],potion_contents={custom_color:15526064},tooltip_display={hidden_components:["potion_contents"]}] 1

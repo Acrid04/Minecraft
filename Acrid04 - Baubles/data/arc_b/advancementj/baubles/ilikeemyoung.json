@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "player_killed_entity",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.ilikeemyoung"]}
+        },
+        "entity": {
+          "flags": {
+            "is_baby": true
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/ilikeemyoung"
+  }
+}

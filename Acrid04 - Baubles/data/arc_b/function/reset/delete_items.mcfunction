@@ -1,0 +1,9 @@
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].0 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].1 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].2 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].3 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].4 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].5 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].6 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].7 set value {id:"minecraft:barrier"}
+$data modify storage arc_b:slots Players[{UUID:$(UUID)}].8 set value {id:"minecraft:barrier"}

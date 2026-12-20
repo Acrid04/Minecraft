@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "player_hurt_entity",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.black_flash"]}
+        },
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "is_player_attack",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/black_flash/_"
+  }
+}

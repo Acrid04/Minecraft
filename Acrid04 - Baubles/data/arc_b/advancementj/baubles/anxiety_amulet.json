@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.anxiety_amulet"]},
+        "periodic_tick": 4
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/anxiety_amulet"
+  }
+}

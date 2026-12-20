@@ -1,0 +1,1 @@
+$data modify storage arc_b:temp Items set from storage arc_b:slots Players[{UUID:$(UUID)}]

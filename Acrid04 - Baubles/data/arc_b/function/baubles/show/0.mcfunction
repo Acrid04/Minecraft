@@ -1,0 +1,1 @@
+function arc_b:baubles/show/1 with storage arc_b:temp Items

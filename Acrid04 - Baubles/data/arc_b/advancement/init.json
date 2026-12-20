@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/init/0"
+  }
+}

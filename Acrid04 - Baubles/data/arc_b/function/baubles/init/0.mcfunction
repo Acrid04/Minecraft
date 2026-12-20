@@ -1,0 +1,1 @@
+function arc_b:baubles/init/1 with entity @s

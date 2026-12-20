@@ -1,0 +1,39 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "tick",
+      "conditions": {
+        "player": [
+          {
+            "condition": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "arc_b.jump.count": {
+                "min": 1
+              }
+            }
+          },
+          {
+            "condition": "entity_properties",
+            "entity": "this",
+            "predicate": {
+              "flags":{
+                "is_sneaking": true,
+                "is_on_ground": false
+              },
+              "type_specific/player": {
+                "gamemode": [
+                  "survival",
+                  "adventure"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/_jump/tick"
+  }
+}

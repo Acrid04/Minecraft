@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Menu",
+  "columns": 3,
+  "actions": [
+    {
+      "label": "Baubles",
+      "action": {
+        "type": "run_command",
+        "command": "trigger Baubles set 1"
+      },
+      "width": 100
+    }
+  ],
+  "pause": false
+}

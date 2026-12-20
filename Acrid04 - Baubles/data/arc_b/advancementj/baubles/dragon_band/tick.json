@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+          "nbt": {"Tags":["arc_b.dragon_band"]}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/dragon_band/tick"
+  }
+}

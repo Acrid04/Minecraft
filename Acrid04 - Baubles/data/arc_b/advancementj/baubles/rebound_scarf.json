@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.rebound_scarf"]}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/rebound_scarf"
+  }
+}

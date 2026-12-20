@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "entity_hurt_player",
+      "conditions": {
+        "player": {
+          "nbt": {"Tags":["arc_b.explosion_charm"]}
+        },
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "is_explosion",
+                "expected": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/explosion_charm/damage"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "consume_item",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.rabbit"]}
+        },
+        "item": {
+          "items": ["carrot","golden_carrot"]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/rabbit/run"
+  }
+}

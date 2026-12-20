@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "entity_killed_player",
+      "conditions": {
+        "player": {
+          "nbt": {"Tags":["arc_b.explosion_charm"]}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/explosion_charm/death"
+  }
+}

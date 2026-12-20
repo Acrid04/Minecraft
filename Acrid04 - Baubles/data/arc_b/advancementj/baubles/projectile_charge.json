@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+        "nbt": {"Tags":["arc_b.projectile_charge"]},
+        "equipment": {
+          "mainhand": {
+            "items": ["bow","egg","blue_egg","brown_egg","snowball"]
+          }
+        }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/projectile_charge/tick"
+  }
+}

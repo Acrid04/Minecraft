@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "some": {
+      "trigger": "tick",
+      "conditions": {
+        "player": {
+          "nbt": {"Tags":["arc_b.dragon_band"]},
+          "periodic_tick": 20
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arc_b:baubles/_/dragon_band/cooldown"
+  }
+}

@@ -1,0 +1,11 @@
+$dialog show @s {"type": "minecraft:notice","body": [\
+    {"type": "minecraft:item","item": $(0),"description": {"text": "Charm Slot 1","click_event": {"action": "run_command","command": "trigger Baubles set 2"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(1),"description": {"text": "Charm Slot 2","click_event": {"action": "run_command","command": "trigger Baubles set 3"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(2),"description": {"text": "Charm Slot 3","click_event": {"action": "run_command","command": "trigger Baubles set 4"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(3),"description": {"text": "Ring Slot 1","click_event": {"action": "run_command","command": "trigger Baubles set 5"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(4),"description": {"text": "Ring Slot 2","click_event": {"action": "run_command","command": "trigger Baubles set 6"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(5),"description": {"text": "Hand Slot","click_event": {"action": "run_command","command": "trigger Baubles set 7"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(6),"description": {"text": "Head Slot 1","click_event": {"action": "run_command","command": "trigger Baubles set 8"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(7),"description": {"text": "Head Slot 2","click_event": {"action": "run_command","command": "trigger Baubles set 9"},"hover_event":{"action": "show_text","value": "[Swap]"}}},\
+    {"type": "minecraft:item","item": $(8),"description": {"text": "Body Slot","click_event": {"action": "run_command","command": "trigger Baubles set 10"},"hover_event":{"action": "show_text","value": "[Swap]"}}}\
+  ],"inputs": [],"pause": false,"title": {"text": "Baubles","color": "gold"}}
